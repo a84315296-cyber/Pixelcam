@@ -1,0 +1,6 @@
+{
+  "name": "PixelCam",
+  "description": "Aplikasi kamera bergaya Google Pixel modern dengan kontrol Pro Camera2, Night Sight, Potret, Video 4K, HDR+, Histogram, Horizon Leveler, dan Galeri MediaStore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

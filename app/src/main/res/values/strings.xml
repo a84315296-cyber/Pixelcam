@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">PixelCam</string>
+
+    <!-- Modes -->
+    <string name="mode_action">Aksi</string>
+    <string name="mode_night">Malam</string>
+    <string name="mode_portrait">Potret</string>
+    <string name="mode_photo">Foto</string>
+    <string name="mode_video">Video</string>
+    <string name="mode_macro">Mikro</string>
+    <string name="mode_panorama">Panorama</string>
+    <string name="mode_pro">Pro</string>
+
+    <!-- Accessibility / Controls -->
+    <string name="cd_shutter_photo">Ambil foto</string>
+    <string name="cd_shutter_video_start">Mulai rekam video</string>
+    <string name="cd_shutter_video_stop">Hentikan rekaman video</string>
+    <string name="cd_flip_camera">Ganti kamera depan atau belakang</string>
+    <string name="cd_open_gallery">Buka galeri foto terbaru</string>
+    <string name="cd_quick_settings">Pengaturan cepat kamera</string>
+    <string name="cd_all_settings">Semua pengaturan PixelCam</string>
+    <string name="cd_pro_controls">Kontrol Pro dan eksposur</string>
+    <string name="cd_dual_exposure">Slider kecerahan dan bayangan</string>
+    <string name="cd_macro_torch">Lampu bantu mikro</string>
+    <string name="cd_pause_video">Jeda rekaman video</string>
+    <string name="cd_resume_video">Lanjutkan rekaman video</string>
+    <string name="cd_video_snapshot">Ambil foto saat merekam</string>
+    <string name="cd_close">Tutup</string>
+    <string name="cd_share">Bagikan media</string>
+    <string name="cd_delete">Hapus media</string>
+    <string name="cd_info">Detail EXIF</string>
+    <string name="cd_photo_picker">Pilih dari galeri perangkat</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_title">Izinkan Akses Kamera</string>
+    <string name="perm_camera_body">PixelCam memerlukan akses kamera untuk mengambil foto HDR+, mode Potret bokeh, kamera Mikro jarak dekat, dan merekam video.</string>
+    <string name="perm_camera_action">Berikan Izin Kamera</string>
+    <string name="perm_camera_settings_action">Buka Pengaturan Aplikasi</string>
+    <string name="perm_audio_note">Izin mikrofon diperlukan untuk merekam suara pada video.</string>
+
+    <!-- Quick Settings & Labels -->
+    <string name="qs_flash">Lampu Kilat</string>
+    <string name="qs_hdr">HDR+</string>
+    <string name="qs_timer">Timer</string>
+    <string name="qs_ratio">Rasio</string>
+    <string name="qs_grid">Kisi</string>
+    <string name="qs_leveler">Level</string>
+    <string name="qs_filter">Filter Warna</string>
+    <string name="qs_more_settings">Pengaturan Lengkap</string>
+
+    <!-- Status messages -->
+    <string name="status_saving">Memproses gambar…</string>
+    <string name="status_macro_hint">Mode Mikro aktif — dekatkan 4–15 cm ke objek</string>
+    <string name="status_portrait_hint">Potret Bokeh — ketuk wajah atau objek fokus</string>
+    <string name="status_night_hint">Tahan perangkat tetap stabil…</string>
+    <string name="status_panorama_start">Ketuk rana lalu geser perlahan ke kanan</string>
+    <string name="status_no_camera">Kamera tidak tersedia pada perangkat ini</string>
+    <string name="gallery_empty_title">Belum Ada Foto</string>
+    <string name="gallery_empty_body">Foto dan video yang Anda ambil dengan PixelCam akan tampil di sini. Anda juga dapat memilih foto dari perangkat.</string>
+</resources>
